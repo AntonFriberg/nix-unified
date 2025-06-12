@@ -11,7 +11,7 @@ in {
   me = {
     username = "antonfr";
     fullname = "Anton Frost";
-    email = "johndoe@lnxnixos.com";
+    email = "anton.friberg@outlook.com";
   };
 
   home.stateVersion = "25.05";
