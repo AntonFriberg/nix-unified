@@ -7,6 +7,7 @@ in {
   imports = [
     self.nixosModules.default
     self.nixosModules.gui
+    inputs.nixos-hardware.nixosModules.framework-amd-ai-300-series
     ./configuration.nix
   ];
 }
