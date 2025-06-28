@@ -17,6 +17,9 @@
   boot.kernelModules = ["kvm-amd"];
   boot.extraModulePackages = [];
 
+  hardware.bluetooth.enable = true;
+  hardware.bluetooth.powerOnBoot = true;
+
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/d8133520-0e30-40d4-9795-3e912694f3c1";
     fsType = "ext4";
