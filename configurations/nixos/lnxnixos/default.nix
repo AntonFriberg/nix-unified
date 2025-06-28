@@ -10,4 +10,7 @@ in {
     inputs.nixos-hardware.nixosModules.framework-amd-ai-300-series
     ./configuration.nix
   ];
+
+  # Enable speaker enhancement from nixos-hardware for Framework Laptop 13
+  hardware.framework.laptop13.audioEnhancement.enable = true;
 }
