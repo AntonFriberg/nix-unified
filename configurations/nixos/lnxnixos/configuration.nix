@@ -97,7 +97,6 @@
     description = "Anton Frost";
     extraGroups = ["networkmanager" "wheel" "qemu-libvirtd" "libvirtd"];
     packages = with pkgs; [
-      vagrant
     ];
   };
 
@@ -150,6 +149,8 @@
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.05"; # Did you read the comment?
 
-  # Vagrant
+  # Virt manager
   virtualisation.libvirtd.enable = true;
+  virtualisation.spiceUSBRedirection.enable = true;
+  programs.virt-manager.enable = true;
 }
